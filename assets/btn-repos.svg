@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 44" width="184" height="44" role="img" aria-label="Repositories">
+  <defs>
+    <linearGradient id="btn_rp_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141c33"/>
+      <stop offset="100%" stop-color="#090d1b"/>
+    </linearGradient>
+    <linearGradient id="btn_rp_border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="btn_rp_gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="btn_rp_clip">
+      <rect x="2" y="2" width="180" height="40" rx="12" ry="12"/>
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="180" height="40" rx="12" ry="12" fill="url(#btn_rp_bg)"/>
+
+  <g clip-path="url(#btn_rp_clip)">
+    <!-- Subtle inner glow -->
+    <ellipse cx="32" cy="22" rx="34" ry="26" fill="#06b6d4" opacity="0.20"/>
+    <ellipse cx="160" cy="22" rx="34" ry="26" fill="#8b5cf6" opacity="0.16"/>
+
+    <!-- Top liquid glass reflection -->
+    <rect x="4" y="3" width="176" height="18" rx="9" fill="url(#btn_rp_gloss)"/>
+
+    <!-- Animated sheen sweep -->
+    <polygon points="-44,0 -18,0 -34,44 -60,44" fill="#ffffff" opacity="0.14">
+      <animateTransform attributeName="transform" type="translate" values="0,0;294,0;294,0" dur="4.6s" begin="0.7s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <rect x="2" y="2" width="180" height="40" rx="12" ry="12" fill="none" stroke="url(#btn_rp_border)" stroke-width="1.2"/>
+  <path d="M 18,3 L 166,3" stroke="#ffffff" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"/>
+
+  <!-- Icon -->
+  <g transform="translate(20, 12)"><rect x="2.5" y="2.5" width="15" height="15" rx="3" fill="none" stroke="#67e8f9" stroke-width="1.6"/><path d="M6 7.5h8M6 10.5h8M6 13.5h5" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round"/></g>
+
+  <!-- Label -->
+  <text x="50" y="27" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9" letter-spacing="0.3">Repositories</text>
+</svg>

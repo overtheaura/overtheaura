@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 142" width="420" height="142" role="img" aria-label="Agentic AI — ACTIVE">
+  <defs>
+    <linearGradient id="c_ag_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11182c"/>
+      <stop offset="100%" stop-color="#070b16"/>
+    </linearGradient>
+    <linearGradient id="c_ag_border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#334155" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="c_ag_gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="c_ag_orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c_ag_clip">
+      <rect x="2" y="2" width="416" height="138" rx="16" ry="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="416" height="138" rx="16" ry="16" fill="url(#c_ag_bg)"/>
+
+  <g clip-path="url(#c_ag_clip)">
+    <!-- Soft aurora glow corners -->
+    <circle cx="56" cy="24" r="96" fill="url(#c_ag_orb)"/>
+    <circle cx="385" cy="128" r="90" fill="#c4b5fd" opacity="0.12"/>
+
+    <!-- Glossy upper glass curve -->
+    <path d="M 0,0 L 420,0 L 420,44 Q 210,70 0,38 Z" fill="url(#c_ag_gloss)"/>
+
+    <!-- Diagonal liquid sheen -->
+    <polygon points="-100,0 -48,0 -84,142 -136,142" fill="#ffffff" opacity="0.09">
+      <animateTransform attributeName="transform" type="translate" values="0,0;660,0;660,0" dur="6.8s" begin="0s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <!-- Crisp border & specular top highlight -->
+  <rect x="2" y="2" width="416" height="138" rx="16" ry="16" fill="none" stroke="url(#c_ag_border)" stroke-width="1.2"/>
+  <path d="M 24,3 L 396,3" stroke="#ffffff" stroke-opacity="0.30" stroke-width="0.9" stroke-linecap="round"/>
+
+  <!-- Icon badge -->
+  <rect x="24" y="22" width="38" height="38" rx="11" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.65" stroke-width="1"/>
+  <g transform="translate(33, 31)"><circle cx="10" cy="10" r="3" fill="#c4b5fd"/><circle cx="10" cy="2.5" r="1.6" fill="#22d3ee"/><circle cx="17" cy="14" r="1.6" fill="#34d399"/><circle cx="3" cy="14" r="1.6" fill="#a78bfa"/><path d="M10 4.2v2.8M12.6 11.4l3 1.8M7.4 11.4l-3 1.8" stroke="#94a3b8" stroke-width="1.2"/></g>
+
+  <!-- Title -->
+  <text x="74" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="16.5" font-weight="700" fill="#f8fafc" letter-spacing="-0.2">Agentic AI</text>
+  <rect x="74" y="47" width="46" height="2" rx="1" fill="#8b5cf6" opacity="0.85"/>
+
+  <!-- Status pill -->
+  <rect x="334" y="26" width="62" height="21" rx="10.5" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6" stroke-opacity="0.58" stroke-width="0.9"/>
+  <text x="365.0" y="40" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="9" font-weight="700" fill="#c4b5fd" letter-spacing="0.8">ACTIVE</text>
+
+  <!-- Description -->
+  <text x="24" y="79" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#cbd5e1">Autonomous loops, tool use &amp; multi-step reasoning.</text>
+  <text x="24" y="95" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" fill="#94a3b8">Architecting systems that plan and execute.</text>
+
+  <!-- Tags -->
+  <rect x="24" y="102" width="66" height="21" rx="6" fill="#ffffff" fill-opacity="0.06" stroke="#8b5cf6" stroke-opacity="0.42" stroke-width="0.8"/><text x="56.8" y="116" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" font-weight="600" fill="#e2e8f0" letter-spacing="0.6">AGENTS</text><rect x="97.6" y="102" width="81" height="21" rx="6" fill="#ffffff" fill-opacity="0.06" stroke="#8b5cf6" stroke-opacity="0.42" stroke-width="0.8"/><text x="138.0" y="116" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" font-weight="600" fill="#e2e8f0" letter-spacing="0.6">TOOL USE</text><rect x="186.39999999999998" y="102" width="88" height="21" rx="6" fill="#ffffff" fill-opacity="0.06" stroke="#8b5cf6" stroke-opacity="0.42" stroke-width="0.8"/><text x="230.6" y="116" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" font-weight="600" fill="#e2e8f0" letter-spacing="0.6">WORKFLOWS</text>
+</svg>
