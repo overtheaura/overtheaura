@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 148" width="180" height="148" role="img" aria-label="Gmail">
+  <defs>
+    <!-- Seamless obsidian deep-space backdrop -->
+    <linearGradient id="og_gm_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#020308"/>
+      <stop offset="50%" stop-color="#04060e"/>
+      <stop offset="100%" stop-color="#020308"/>
+    </linearGradient>
+
+    <!-- Realistic astronomical sphere shading (lit upper-left crescent -> deep night shadow) -->
+    <radialGradient id="og_gm_sphere" cx="28%" cy="24%" r="76%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="22%" stop-color="#7f1d1d"/>
+      <stop offset="60%" stop-color="#1c090a"/>
+      <stop offset="88%" stop-color="#04060c"/>
+      <stop offset="100%" stop-color="#010205"/>
+    </radialGradient>
+
+    <!-- Night-side terminator shadow mask -->
+    <radialGradient id="og_gm_term" cx="80%" cy="78%" r="66%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.88"/>
+      <stop offset="52%" stop-color="#000000" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle atmospheric scatter halo (no filter blur!) -->
+    <radialGradient id="og_gm_atmo" cx="50%" cy="50%" r="50%">
+      <stop offset="56%" stop-color="#fca5a5" stop-opacity="0.24"/>
+      <stop offset="80%" stop-color="#7f1d1d" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="og_gm_ring" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.05"/>
+      <stop offset="26%" stop-color="#f59e0b" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.46"/>
+      <stop offset="76%" stop-color="#f59e0b" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <linearGradient id="og_gm_track" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#e2e8f0" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <clipPath id="og_gm_sphereClip">
+      <circle cx="0" cy="0" r="29"/>
+    </clipPath>
+    <clipPath id="og_gm_backHalf">
+      <rect x="-56" y="-56" width="112" height="56"/>
+    </clipPath>
+    <clipPath id="og_gm_frontHalf">
+      <rect x="-56" y="0" width="112" height="56"/>
+    </clipPath>
+  </defs>
+
+  <!-- Continuous pitch-black strip background -->
+  <path d="M 0,1 L 180,1 L 179,147 L 0,147 L 1,1 Z" fill="url(#og_gm_bg)"/>
+
+  <!-- Subtle twinkling astronomical dust -->
+  <circle cx="75.0" cy="68.5" r="0.78" fill="#e2e8f0" opacity="0.35"/><circle cx="55.5" cy="34.3" r="0.63" fill="#ffffff" opacity="0.25"/><circle cx="92.2" cy="116.9" r="0.70" fill="#bae6fd" opacity="0.44"/><circle cx="133.6" cy="82.4" r="0.53" fill="#fef3c7" opacity="0.55"/><circle cx="109.2" cy="22.1" r="0.39" fill="#ffffff" opacity="0.30"/><circle cx="59.7" cy="111.9" r="0.76" fill="#fef3c7" opacity="0.20"/><circle cx="71.3" cy="61.5" r="0.81" fill="#e2e8f0" opacity="0.24"/><circle cx="130.5" cy="93.9" r="0.37" fill="#bae6fd" opacity="0.49"/><circle cx="129.1" cy="85.0" r="0.77" fill="#fef3c7" opacity="0.34"/><circle cx="85.2" cy="59.0" r="0.75" fill="#e2e8f0" opacity="0.28"/><circle cx="82.7" cy="95.8" r="0.69" fill="#fef3c7" opacity="0.45"/><circle cx="167.6" cy="89.7" r="0.49" fill="#ffffff" opacity="0.28"/><circle cx="10.4" cy="91.4" r="0.67" fill="#fef3c7" opacity="0.62"/><circle cx="66.5" cy="31.5" r="0.41" fill="#fef3c7" opacity="0.23"/>
+
+  <!-- Continuous solar-system orbital guide line linking all 5 planets -->
+  <line x1="-4" y1="64" x2="184" y2="64" stroke="url(#og_gm_track)" stroke-width="0.9" stroke-dasharray="3 6"/>
+
+  <!-- Subtle local elliptical orbit path -->
+  <ellipse cx="90" cy="64" rx="20" ry="7.5" fill="none" stroke="#f59e0b" stroke-opacity="0.16" stroke-width="0.8"/>
+
+  <!-- Moving 3D planet riding smoothly along its own elliptical orbit! -->
+  <g transform="translate(90,64)">
+    <g>
+      <animateMotion dur="8.2s" begin="-4.4s" repeatCount="indefinite" path="M -20,0 A 20,7.5 0 1,1 20,0 A 20,7.5 0 1,1 -20,0 Z"/>
+
+      <!-- Soft atmospheric aura -->
+      <circle r="41" fill="url(#og_gm_atmo)"/>
+
+      <!-- Back half of tilted ring -->
+      <g clip-path="url(#og_gm_backHalf)">
+        <g transform="rotate(14)">
+          <ellipse rx="44" ry="10.5" fill="none" stroke="url(#og_gm_ring)" stroke-width="3.6"/>
+          <ellipse rx="38" ry="8.7" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.7"/>
+        </g>
+      </g>
+
+      <!-- Textured matte-satin realistic planet sphere -->
+      <circle r="29" fill="url(#og_gm_sphere)"/>
+      <g clip-path="url(#og_gm_sphereClip)">
+        <ellipse cx="0" cy="-11" rx="34" ry="4.5" fill="#fb923c" opacity="0.18" transform="rotate(-10 0 -11)"/>
+        <ellipse cx="0" cy="3" rx="36" ry="5.5" fill="#fde68a" opacity="0.09" transform="rotate(-10 0 3)"/>
+        <ellipse cx="0" cy="14" rx="34" ry="4.0" fill="#fb923c" opacity="0.14" transform="rotate(-10 0 14)"/>
+        <circle r="29" fill="url(#og_gm_term)"/>
+      </g>
+
+      <!-- Razor-thin lit Fresnel crescent rim (no glossy candy sticker!) -->
+      <path d="M -25,-14 A 29,29 0 0 1 16,-24" fill="none" stroke="#fca5a5" stroke-opacity="0.58" stroke-width="1.1" stroke-linecap="round"/>
+
+      <!-- Crisp refined emblem on the planet face -->
+      <g transform="translate(-11,-11) scale(0.92)">
+        <g transform="translate(0.8,1.2)" opacity="0.50"><rect x="3.2" y="5.6" width="17.6" height="12.8" rx="2.4" fill="none" stroke="#02040a" stroke-width="1.8"/><path d="M4 6.6L12 13l8-6.4" fill="none" stroke="#02040a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <rect x="3.2" y="5.6" width="17.6" height="12.8" rx="2.4" fill="none" stroke="#f8fafc" stroke-width="1.8"/><path d="M4 6.6L12 13l8-6.4" fill="none" stroke="#f8fafc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Front half of tilted ring -->
+      <g clip-path="url(#og_gm_frontHalf)">
+        <g transform="rotate(14)">
+          <ellipse rx="44" ry="10.5" fill="none" stroke="url(#og_gm_ring)" stroke-width="3.6"/>
+          <ellipse rx="38" ry="8.7" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+        </g>
+      </g>
+
+      <!-- Tiny crisp orbiting satellite moon -->
+      <g transform="rotate(14)">
+        <circle r="2.2" fill="#fef3c7">
+          <animateMotion dur="5.1s" begin="-4.4s" repeatCount="indefinite" path="M -44,0 A 44,10.5 0 1,1 44,0 A 44,10.5 0 1,1 -44,0 Z"/>
+        </circle>
+      </g>
+    </g>
+  </g>
+
+  <!-- Minimal cinema-grade wide-tracked label (no sloppy pill box!) -->
+  <text x="90" y="124" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="500" letter-spacing="2.6" fill="#cbd5e1">GMAIL</text>
+  <line x1="78" y1="133" x2="102" y2="133" stroke="#fca5a5" stroke-opacity="0.45" stroke-width="0.9" stroke-linecap="round"/>
+
+  <!-- Whisper-thin continuous obsidian frame edges -->
+  <line x1="0" y1="1" x2="180" y2="1" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="0" y1="147" x2="180" y2="147" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+</svg>
