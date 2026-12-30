@@ -28,8 +28,19 @@
   <img src="./assets/orbit-line.svg" width="100%" alt="Orbit divider" />
 </p>
 
+### Languages & Dev Tools
+
 <p align="center">
-  <img src="./assets/skills-constellation-v2.svg" width="100%" alt="Python, Git, Linux, n8n, Antigravity, Gen AI, RAG, LangChain, AI Agents, AI-Native Dev" />
+  <img src="./assets/icons/linux.svg" width="52" height="52" alt="Linux" title="Linux" />
+  <img src="./assets/icons/c.svg" width="52" height="52" alt="C" title="C" />
+  <img src="./assets/icons/python.svg" width="52" height="52" alt="Python" title="Python" />
+  <img src="./assets/icons/langchain.svg" width="52" height="52" alt="LangChain" title="LangChain" />
+  <img src="./assets/icons/rag.svg" width="52" height="52" alt="RAG" title="RAG" />
+  <img src="./assets/icons/n8n.svg" width="52" height="52" alt="n8n" title="n8n" />
+  <img src="./assets/icons/antigravity.svg" width="52" height="52" alt="Antigravity" title="Antigravity" />
+  <img src="./assets/icons/cursor.svg" width="52" height="52" alt="Cursor" title="Cursor" />
+  <img src="./assets/icons/vscode.svg" width="52" height="52" alt="VS Code" title="VS Code" />
+  <img src="./assets/icons/fastai.svg" width="52" height="52" alt="fast.ai" title="fast.ai" />
 </p>
 
 <p align="center">
