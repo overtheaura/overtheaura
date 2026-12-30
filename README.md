@@ -23,11 +23,11 @@ Most people chase noise and memorize boilerplate. I'm building the opposite: **l
 ### `//` Focus & Systems
 
 <p align="center">
-  <img src="./assets/card-agentic.svg" width="400" alt="Agentic AI — Autonomous loops, tool use and multi-step reasoning" />
-  <img src="./assets/card-genai.svg" width="400" alt="Generative AI — LLMs, prompting and intelligent interfaces" />
+  <img src="./assets/card-agentic.svg" width="49%" alt="Agentic AI — Autonomous loops, tool use and multi-step reasoning" />
+  <img src="./assets/card-genai.svg" width="49%" alt="Generative AI — LLMs, prompting and intelligent interfaces" />
   <br />
-  <img src="./assets/card-automation.svg" width="400" alt="Automation Systems — Self-running pipelines that eliminate busywork" />
-  <img src="./assets/card-foundations.svg" width="400" alt="AI-Native Dev — Python, Git and modern AI-first engineering" />
+  <img src="./assets/card-automation.svg" width="49%" alt="Automation Systems — Self-running pipelines that eliminate busywork" />
+  <img src="./assets/card-foundations.svg" width="49%" alt="AI-Native Dev — Python, Git and modern AI-first engineering" />
 </p>
 
 <p align="center">

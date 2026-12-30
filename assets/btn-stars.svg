@@ -37,8 +37,8 @@
   <path d="M 18,3 L 150,3" stroke="#ffffff" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"/>
 
   <!-- Icon -->
-  <g transform="translate(20, 12)"><polygon points="10,2 12.4,7.2 18,7.9 13.8,11.8 14.9,17.4 10,14.6 5.1,17.4 6.2,11.8 2,7.9 7.6,7.2" fill="none" stroke="#6ee7b7" stroke-width="1.6" stroke-linejoin="round"/></g>
+  <g transform="translate(42.2, 12)"><polygon points="10,2 12.4,7.2 18,7.9 13.8,11.8 14.9,17.4 10,14.6 5.1,17.4 6.2,11.8 2,7.9 7.6,7.2" fill="none" stroke="#6ee7b7" stroke-width="1.6" stroke-linejoin="round"/></g>
 
   <!-- Label -->
-  <text x="50" y="27" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9" letter-spacing="0.3">Starred</text>
+  <text x="71.2" y="27" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9" letter-spacing="0.3">Starred</text>
 </svg>
