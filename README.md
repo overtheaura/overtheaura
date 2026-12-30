@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/cosmos-hero.svg" width="100%" alt="Hello World" />
+  <img src="./assets/event-horizon.svg" width="100%" alt="Hello World" />
 </p>
 
 <p align="center">
