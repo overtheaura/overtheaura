@@ -1,35 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 174 42" width="174" height="42" role="img" aria-label="Twitter / X">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 40" width="144" height="40" role="img" aria-label="Twitter">
   <defs>
     <linearGradient id="b_x_bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#172c44"/>
-      <stop offset="52%" stop-color="#0d1b2c"/>
-      <stop offset="100%" stop-color="#060d18"/>
+      <stop offset="0%" stop-color="#111c36"/>
+      <stop offset="100%" stop-color="#060b18"/>
     </linearGradient>
-    <linearGradient id="b_x_gloss" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+    <linearGradient id="b_x_gl" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="b_x_clip">
-      <rect x="2" y="2" width="170" height="38" rx="10" ry="10"/>
+    <clipPath id="b_x_cp">
+      <rect x="1.5" y="1.5" width="141" height="37" rx="20"/>
     </clipPath>
   </defs>
-
-  <rect x="1" y="2" width="172" height="39" rx="11" ry="11" fill="#02060d"/>
-  <rect x="2" y="2" width="170" height="38" rx="10" ry="10" fill="url(#b_x_bg)"/>
-
-  <g clip-path="url(#b_x_clip)">
-    <rect x="3" y="2" width="168" height="17" rx="8" fill="url(#b_x_gloss)"/>
-    <rect x="2" y="37" width="170" height="3" fill="#ffb347" opacity="0.55"/>
-    <polygon points="-38,0 -16,0 -30,42 -52,42" fill="#e0f2fe" opacity="0.16">
-      <animateTransform attributeName="transform" type="translate" values="0,0;270,0;270,0" dur="4.2s" begin="2.4s" repeatCount="indefinite"/>
+  <rect x="1.5" y="1.5" width="141" height="37" rx="20" fill="url(#b_x_bg)"/>
+  <g clip-path="url(#b_x_cp)">
+    <rect x="4" y="2" width="136" height="15" rx="8" fill="url(#b_x_gl)"/>
+    <polygon points="-36,0 -16,0 -28,40 -48,40" fill="#e0f2fe" opacity="0.16">
+      <animateTransform attributeName="transform" type="translate" values="0,0;234,0;234,0" dur="4.6s" begin="2.4s" repeatCount="indefinite"/>
     </polygon>
   </g>
-
-  <rect x="2" y="2" width="170" height="38" rx="10" ry="10" fill="none" stroke="#ffb347" stroke-opacity="0.65" stroke-width="1.1"/>
-  <path d="M 14,3 L 160,3" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.9" stroke-linecap="round"/>
-  <circle cx="14" cy="21" r="2.2" fill="#ff6b6b">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="2.4s" repeatCount="indefinite"/>
-  </circle>
-  <g transform="translate(32.8, 12)"><path d="M13.6 2h2.3l-5 5.7 5.9 7.8h-4.6l-3.6-4.7-4.1 4.7H2.2l5.3-6.1L1.9 2h4.7l3.3 4.3 3.7-4.3zm-.8 12.1h1.3L6 3.3H4.7l8.1 10.8z" fill="#f1f5f9"/></g>
-  <text x="58.8" y="25.5" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9" letter-spacing="0.2">Twitter / X</text>
+  <rect x="1.5" y="1.5" width="141" height="37" rx="20" fill="none" stroke="#e0f2fe" stroke-opacity="0.58" stroke-width="1"/>
+  <g transform="translate(32.4, 11)"><path d="M13.6 2h2.3l-5 5.7 5.9 7.8h-4.6l-3.6-4.7-4.1 4.7H2.2l5.3-6.1L1.9 2h4.7l3.3 4.3 3.7-4.3zm-.8 12.1h1.3L6 3.3H4.7l8.1 10.8z" fill="#f1f5f9"/></g>
+  <text x="58.4" y="24.5" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">Twitter</text>
 </svg>

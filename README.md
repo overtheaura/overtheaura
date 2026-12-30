@@ -1,46 +1,28 @@
 <p align="center">
-  <img src="./assets/skyline-header.svg" width="100%" alt="SYSTEM ONLINE — Midnight Rain Skyline" />
+  <img src="./assets/space-header.svg" width="100%" alt="OVER THE AURA — Deep Space 3D" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/overtheauraa"><img src="./assets/btn-github.svg" width="162" height="42" alt="GitHub" /></a>
-  <a href="https://github.com/overtheauraa?tab=repositories"><img src="./assets/btn-repos.svg" width="156" height="42" alt="Repos" /></a>
-  <a href="https://github.com/overtheauraa?tab=stars"><img src="./assets/btn-stars.svg" width="162" height="42" alt="Starred" /></a>
+  <a href="https://github.com/overtheauraa"><img src="./assets/btn-github.svg" width="142" height="40" alt="GitHub" /></a>
+  <a href="https://github.com/overtheauraa?tab=repositories"><img src="./assets/btn-repos.svg" width="136" height="40" alt="Repos" /></a>
+  <a href="https://github.com/overtheauraa?tab=stars"><img src="./assets/btn-stars.svg" width="142" height="40" alt="Starred" /></a>
 </p>
 
 <!--
-  TWITTER / X BUTTON (ready to enable once you send your handle):
-  <a href="https://x.com/YOUR_HANDLE"><img src="./assets/btn-x.svg" width="174" height="42" alt="Twitter / X" /></a>
+  TWITTER / X BUTTON: replace YOUR_HANDLE and uncomment when ready:
+  <a href="https://x.com/YOUR_HANDLE"><img src="./assets/btn-x.svg" width="144" height="40" alt="Twitter" /></a>
 -->
 
-### About
-
-Hey, I'm **Saumyajit**. Just getting started properly with code and obsessed with **AI, automation systems, and building stuff that runs on its own**. Right now I'm learning **Python** and **Git** while experimenting with **Gen AI, agents, and AI-native dev** — keeping this page alive and adding new skills as I actually learn them.
-
-### Focus
+Hi, I'm **Saumyajit**. Learning **Python**, **Git**, **AI**, and **automation** — keeping things simple and adding more as I grow.
 
 <p align="center">
-  <img src="./assets/card-python.svg" width="49%" alt="Python — learning scripts, logic and building from scratch" />
-  <img src="./assets/card-git.svg" width="49%" alt="Git & GitHub — branches, commits and clean history" />
-  <br />
-  <img src="./assets/card-automation.svg" width="49%" alt="Automation — workflows, bots and self-running tasks" />
-  <img src="./assets/card-ai.svg" width="49%" alt="Gen AI & Agents — LLM tools and AI-native software dev" />
+  <img src="./assets/space-divider.svg" width="100%" alt="Orbit divider" />
 </p>
 
 <p align="center">
-  <img src="./assets/rain-divider.svg" width="100%" alt="Animated skyline rain divider" />
-</p>
-
-### Toolkit
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" height="48" alt="Python, Git, GitHub, VS Code" />
+  <img src="./assets/skills-orbs.svg" width="100%" alt="Animated 3D skill planets: Python, Git, Gen AI, Agents, Automation, AI-Native" />
 </p>
 
 <p align="center">
-  <img src="./assets/xp-bar.svg" width="100%" alt="Level 01 animated progress bar" />
-</p>
-
-<p align="center">
-  <sub><b>overtheauraa</b> · Midnight Rain Edition · Updating as I learn</sub>
+  <sub>overtheauraa</sub>
 </p>
