@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" width="420" height="132" role="img" aria-label="Gen AI &amp; Agents — EXPLORING">
+  <defs>
+    <linearGradient id="c_ai_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#112238"/>
+      <stop offset="100%" stop-color="#07101c"/>
+    </linearGradient>
+    <linearGradient id="c_ai_gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c_ai_clip">
+      <rect x="2" y="2" width="416" height="128" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="416" height="128" rx="14" ry="14" fill="url(#c_ai_bg)"/>
+
+  <g clip-path="url(#c_ai_clip)">
+    <!-- Subtle inner wet-glass window panel for mini live animation -->
+    <rect x="22" y="56" width="376" height="58" rx="8" fill="#040b15" stroke="#ff6b6b" stroke-opacity="0.28" stroke-width="0.9"/>
+    <circle cx="92" cy="85" r="10" fill="none" stroke="#ff6b6b" stroke-width="1.2" opacity="0.8"><animate attributeName="r" values="6;26" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.85;0" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="92" cy="85" r="10" fill="none" stroke="#ffb347" stroke-width="1.2" opacity="0.8"><animate attributeName="r" values="6;26" dur="2.6s" begin="-1.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.85;0" dur="2.6s" begin="-1.3s" repeatCount="indefinite"/></circle><circle cx="92" cy="85" r="5" fill="#ffb347"/><polyline points="148,96 174,80 198,90 226,70 256,88 286,74 316,84 352,68 378,79" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="226" cy="70" r="3" fill="#fef3c7"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle><circle cx="352" cy="68" r="3" fill="#5eead4"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.6s" repeatCount="indefinite"/></circle>
+
+    <!-- Glossy upper bevel -->
+    <path d="M 0,0 L 420,0 L 420,38 Q 210,56 0,34 Z" fill="url(#c_ai_gloss)"/>
+
+    <!-- Rain-glass light sweep -->
+    <polygon points="-80,0 -40,0 -74,132 -114,132" fill="#e0f2fe" opacity="0.08">
+      <animateTransform attributeName="transform" type="translate" values="0,0;620,0;620,0" dur="6.2s" begin="2.1s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <rect x="2" y="2" width="416" height="128" rx="14" ry="14" fill="none" stroke="#ff6b6b" stroke-opacity="0.58" stroke-width="1.2"/>
+  <path d="M 18,3 L 402,3" stroke="#ffffff" stroke-opacity="0.34" stroke-width="0.9" stroke-linecap="round"/>
+
+  <!-- Header -->
+  <circle cx="30" cy="30" r="4.5" fill="#ff6b6b">
+    <animate attributeName="opacity" values="1;0.32;1" dur="2.2s" begin="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="44" y="34" font-family="'Segoe UI', -apple-system, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Gen AI &amp; Agents</text>
+  <text x="44" y="47" font-family="'Segoe UI', sans-serif" font-size="10.8" fill="#94a3b8">LLM tools &amp; AI-native software dev</text>
+
+  <rect x="317" y="20" width="79" height="20" rx="10" fill="#ff6b6b" fill-opacity="0.16" stroke="#ff6b6b" stroke-opacity="0.6" stroke-width="0.8"/>
+  <text x="356.5" y="33.5" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="9" font-weight="700" fill="#ff6b6b" letter-spacing="0.7">EXPLORING</text>
+</svg>

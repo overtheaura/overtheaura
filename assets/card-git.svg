@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" width="420" height="132" role="img" aria-label="Git &amp; GitHub — ACTIVE">
+  <defs>
+    <linearGradient id="c_gt_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#112238"/>
+      <stop offset="100%" stop-color="#07101c"/>
+    </linearGradient>
+    <linearGradient id="c_gt_gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c_gt_clip">
+      <rect x="2" y="2" width="416" height="128" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="416" height="128" rx="14" ry="14" fill="url(#c_gt_bg)"/>
+
+  <g clip-path="url(#c_gt_clip)">
+    <!-- Subtle inner wet-glass window panel for mini live animation -->
+    <rect x="22" y="56" width="376" height="58" rx="8" fill="#040b15" stroke="#ffb347" stroke-opacity="0.28" stroke-width="0.9"/>
+    <line x1="48" y1="78" x2="364" y2="78" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.5"/><path d="M 118,78 C 142,78 148,98 172,98 L 266,98 C 290,98 296,78 318,78" fill="none" stroke="#ffb347" stroke-width="2" stroke-opacity="0.78"/><circle cx="62" cy="78" r="5" fill="#38bdf8"/><circle cx="118" cy="78" r="5" fill="#5eead4"/><circle cx="186" cy="98" r="5" fill="#ffb347"/><circle cx="248" cy="98" r="5" fill="#ff6b6b"/><circle cx="318" cy="78" r="5" fill="#5eead4"/><circle cx="358" cy="78" r="5" fill="#38bdf8"/><circle cx="62" cy="78" r="3.2" fill="#ffffff"><animate attributeName="cx" values="62;118;186;248;318;358;62" dur="4.2s" repeatCount="indefinite"/><animate attributeName="cy" values="78;78;98;98;78;78;78" dur="4.2s" repeatCount="indefinite"/></circle><text x="48" y="109" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" fill="#7dd3fc">main</text><text x="192" y="72" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" fill="#fde68a">experiment</text>
+
+    <!-- Glossy upper bevel -->
+    <path d="M 0,0 L 420,0 L 420,38 Q 210,56 0,34 Z" fill="url(#c_gt_gloss)"/>
+
+    <!-- Rain-glass light sweep -->
+    <polygon points="-80,0 -40,0 -74,132 -114,132" fill="#e0f2fe" opacity="0.08">
+      <animateTransform attributeName="transform" type="translate" values="0,0;620,0;620,0" dur="6.2s" begin="0.7s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <rect x="2" y="2" width="416" height="128" rx="14" ry="14" fill="none" stroke="#ffb347" stroke-opacity="0.58" stroke-width="1.2"/>
+  <path d="M 18,3 L 402,3" stroke="#ffffff" stroke-opacity="0.34" stroke-width="0.9" stroke-linecap="round"/>
+
+  <!-- Header -->
+  <circle cx="30" cy="30" r="4.5" fill="#ffb347">
+    <animate attributeName="opacity" values="1;0.32;1" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="44" y="34" font-family="'Segoe UI', -apple-system, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Git &amp; GitHub</text>
+  <text x="44" y="47" font-family="'Segoe UI', sans-serif" font-size="10.8" fill="#94a3b8">Branches, commits &amp; clean history</text>
+
+  <rect x="334" y="20" width="62" height="20" rx="10" fill="#ffb347" fill-opacity="0.16" stroke="#ffb347" stroke-opacity="0.6" stroke-width="0.8"/>
+  <text x="365.0" y="33.5" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="9" font-weight="700" fill="#ffb347" letter-spacing="0.7">ACTIVE</text>
+</svg>

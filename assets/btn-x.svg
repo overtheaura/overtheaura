@@ -1,44 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 178 44" width="178" height="44" role="img" aria-label="X / Twitter">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 174 42" width="174" height="42" role="img" aria-label="Twitter / X">
   <defs>
-    <linearGradient id="btn_x_bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#141c33"/>
-      <stop offset="100%" stop-color="#090d1b"/>
+    <linearGradient id="b_x_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172c44"/>
+      <stop offset="52%" stop-color="#0d1b2c"/>
+      <stop offset="100%" stop-color="#060d18"/>
     </linearGradient>
-    <linearGradient id="btn_x_border" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.9"/>
-    </linearGradient>
-    <linearGradient id="btn_x_gloss" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+    <linearGradient id="b_x_gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="btn_x_clip">
-      <rect x="2" y="2" width="174" height="40" rx="12" ry="12"/>
+    <clipPath id="b_x_clip">
+      <rect x="2" y="2" width="170" height="38" rx="10" ry="10"/>
     </clipPath>
   </defs>
 
-  <rect x="2" y="2" width="174" height="40" rx="12" ry="12" fill="url(#btn_x_bg)"/>
+  <rect x="1" y="2" width="172" height="39" rx="11" ry="11" fill="#02060d"/>
+  <rect x="2" y="2" width="170" height="38" rx="10" ry="10" fill="url(#b_x_bg)"/>
 
-  <g clip-path="url(#btn_x_clip)">
-    <!-- Subtle inner glow -->
-    <ellipse cx="32" cy="22" rx="34" ry="26" fill="#c4b5fd" opacity="0.20"/>
-    <ellipse cx="154" cy="22" rx="34" ry="26" fill="#22d3ee" opacity="0.16"/>
-
-    <!-- Top liquid glass reflection -->
-    <rect x="4" y="3" width="170" height="18" rx="9" fill="url(#btn_x_gloss)"/>
-
-    <!-- Animated sheen sweep -->
-    <polygon points="-44,0 -18,0 -34,44 -60,44" fill="#ffffff" opacity="0.14">
-      <animateTransform attributeName="transform" type="translate" values="0,0;288,0;288,0" dur="4.6s" begin="2.1s" repeatCount="indefinite"/>
+  <g clip-path="url(#b_x_clip)">
+    <rect x="3" y="2" width="168" height="17" rx="8" fill="url(#b_x_gloss)"/>
+    <rect x="2" y="37" width="170" height="3" fill="#ffb347" opacity="0.55"/>
+    <polygon points="-38,0 -16,0 -30,42 -52,42" fill="#e0f2fe" opacity="0.16">
+      <animateTransform attributeName="transform" type="translate" values="0,0;270,0;270,0" dur="4.2s" begin="2.4s" repeatCount="indefinite"/>
     </polygon>
   </g>
 
-  <rect x="2" y="2" width="174" height="40" rx="12" ry="12" fill="none" stroke="url(#btn_x_border)" stroke-width="1.2"/>
-  <path d="M 18,3 L 160,3" stroke="#ffffff" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"/>
-
-  <!-- Icon -->
-  <g transform="translate(31.6, 12)"><path d="M15.1 2.5h2.5l-5.5 6.3 6.5 8.7h-5.1l-4-5.2-4.5 5.2H2.5l5.9-6.8L2.2 2.5h5.2l3.6 4.8 4.1-4.8zm-.9 13.5h1.4L6.7 3.9H5.2l9 12.1z" fill="#f1f5f9"/></g>
-
-  <!-- Label -->
-  <text x="60.6" y="27" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9" letter-spacing="0.3">X / Twitter</text>
+  <rect x="2" y="2" width="170" height="38" rx="10" ry="10" fill="none" stroke="#ffb347" stroke-opacity="0.65" stroke-width="1.1"/>
+  <path d="M 14,3 L 160,3" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="14" cy="21" r="2.2" fill="#ff6b6b">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(32.8, 12)"><path d="M13.6 2h2.3l-5 5.7 5.9 7.8h-4.6l-3.6-4.7-4.1 4.7H2.2l5.3-6.1L1.9 2h4.7l3.3 4.3 3.7-4.3zm-.8 12.1h1.3L6 3.3H4.7l8.1 10.8z" fill="#f1f5f9"/></g>
+  <text x="58.8" y="25.5" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9" letter-spacing="0.2">Twitter / X</text>
 </svg>
