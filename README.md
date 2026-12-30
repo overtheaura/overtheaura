@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/big-bang-v3.svg" width="100%" alt="Hello World" />
+  <img src="./assets/big-bang-60fps.svg" width="100%" alt="Hello World" />
 </p>
 
 <p align="center">
