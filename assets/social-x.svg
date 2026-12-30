@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 116" width="128" height="116" role="img" aria-label="X">
+  <defs>
+    <radialGradient id="sg_x_body" cx="32%" cy="26%" r="76%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="30%" stop-color="#475569"/>
+      <stop offset="78%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#02040b"/>
+    </radialGradient>
+    <radialGradient id="sg_x_shadow" cx="80%" cy="76%" r="64%">
+      <stop offset="0%" stop-color="#010207" stop-opacity="0.72"/>
+      <stop offset="56%" stop-color="#010207" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#010207" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sg_x_halo" cx="50%" cy="50%" r="50%">
+      <stop offset="48%" stop-color="#475569" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#475569" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sg_x_ring" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.08"/>
+      <stop offset="28%" stop-color="#f8fafc" stop-opacity="0.76"/>
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0.48"/>
+      <stop offset="76%" stop-color="#cbd5e1" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0.08"/>
+    </linearGradient>
+    <clipPath id="sg_x_back">
+      <rect x="0" y="0" width="128" height="48"/>
+    </clipPath>
+    <clipPath id="sg_x_front">
+      <rect x="0" y="48" width="128" height="68"/>
+    </clipPath>
+  </defs>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="4.4s" begin="-1.5s" repeatCount="indefinite"/>
+
+    <!-- Soft atmospheric cosmic glow -->
+    <circle cx="64" cy="48" r="42" fill="url(#sg_x_halo)"/>
+
+    <!-- Back half of tilted ring -->
+    <g clip-path="url(#sg_x_back)">
+      <g transform="translate(64,48) rotate(-14)">
+        <ellipse cx="0" cy="0" rx="49" ry="13" fill="none" stroke="url(#sg_x_ring)" stroke-width="5.2"/>
+        <ellipse cx="0" cy="0" rx="42" ry="10.8" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="0.9"/>
+      </g>
+    </g>
+
+    <!-- 3D glossy planet sphere -->
+    <circle cx="64" cy="48" r="30" fill="url(#sg_x_body)"/>
+    <circle cx="64" cy="48" r="30" fill="url(#sg_x_shadow)"/>
+    <!-- Crisp specular rim & top gloss reflection -->
+    <ellipse cx="55" cy="36" rx="12" ry="6.2" fill="#ffffff" opacity="0.26" transform="rotate(-28 55 36)"/>
+    <path d="M 38,34 A 30,30 0 0 1 76,21" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="64" cy="48" r="30" fill="none" stroke="#f8fafc" stroke-opacity="0.28" stroke-width="0.8"/>
+
+    <!-- Crisp 3D-embossed social logo centered on planet face -->
+    <g transform="translate(52, 36)">
+      <g transform="translate(0.9, 1.4)" opacity="0.42"><path d="M17.5 3.6h2.9l-6.4 7.3 7.5 9.9h-5.9l-4.6-6-5.3 6H2.8l6.8-7.8L2.4 3.6h6l4.2 5.5 4.9-5.5zm-1 15.4h1.6L7.5 5.3H5.8l10.7 13.7z" fill="#020617"/></g>
+      <path d="M17.5 3.6h2.9l-6.4 7.3 7.5 9.9h-5.9l-4.6-6-5.3 6H2.8l6.8-7.8L2.4 3.6h6l4.2 5.5 4.9-5.5zm-1 15.4h1.6L7.5 5.3H5.8l10.7 13.7z" fill="#ffffff"/>
+    </g>
+
+    <!-- Front half of tilted ring wrapping cleanly over lower hemisphere -->
+    <g clip-path="url(#sg_x_front)">
+      <g transform="translate(64,48) rotate(-14)">
+        <ellipse cx="0" cy="0" rx="49" ry="13" fill="none" stroke="url(#sg_x_ring)" stroke-width="5.2"/>
+        <ellipse cx="0" cy="0" rx="42" ry="10.8" fill="none" stroke="#ffffff" stroke-opacity="0.34" stroke-width="0.9"/>
+      </g>
+    </g>
+
+    <!-- Tiny glowing orbiting moon -->
+    <g transform="translate(64,48) rotate(-14)">
+      <circle r="3.4" fill="#ffffff">
+        <animateMotion dur="4.6s" begin="-1.5s" repeatCount="indefinite" path="M -49,0 A 49,13 0 1,1 49,0 A 49,13 0 1,1 -49,0 Z"/>
+      </circle>
+      <circle r="6" fill="#f8fafc" opacity="0.24">
+        <animateMotion dur="4.6s" begin="-1.5s" repeatCount="indefinite" path="M -49,0 A 49,13 0 1,1 49,0 A 49,13 0 1,1 -49,0 Z"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- Sleek dark pill caption (legible on both dark & light GitHub themes) -->
+  <rect x="36.0" y="90" width="56" height="20" rx="10" fill="#060d1f" fill-opacity="0.92" stroke="#475569" stroke-opacity="0.55" stroke-width="0.9"/>
+  <text x="64" y="103.5" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.8" font-weight="600" fill="#f1f5f9" letter-spacing="0.3">X</text>
+</svg>
