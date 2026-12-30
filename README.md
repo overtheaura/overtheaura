@@ -2,7 +2,17 @@
   <img src="./assets/big-bang-60fps.svg" width="100%" alt="Hello World" />
 </p>
 
-<p align="center"><a href="https://github.com/overtheauraa"><img src="./assets/orbit-github.svg" width="20%" alt="GitHub" /></a><a href="https://x.com"><img src="./assets/orbit-x.svg" width="20%" alt="X" /></a><a href="https://instagram.com"><img src="./assets/orbit-instagram.svg" width="20%" alt="Instagram" /></a><a href="https://mail.google.com"><img src="./assets/orbit-gmail.svg" width="20%" alt="Gmail" /></a><a href="https://discord.com"><img src="./assets/orbit-discord.svg" width="20%" alt="Discord" /></a></p>
+<p align="center">
+  <img src="./assets/solar-system.svg" width="100%" alt="Solar System — X, Gmail, GitHub, Instagram, Discord orbiting the Sun" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/overtheauraa"><img src="https://img.shields.io/badge/GitHub-05070e?style=flat-square&logo=github&logoColor=e2e8f0" alt="GitHub" /></a>
+  <a href="https://x.com"><img src="https://img.shields.io/badge/X-05070e?style=flat-square&logo=x&logoColor=fde68a" alt="X" /></a>
+  <a href="https://instagram.com"><img src="https://img.shields.io/badge/Instagram-05070e?style=flat-square&logo=instagram&logoColor=fda4af" alt="Instagram" /></a>
+  <a href="https://mail.google.com"><img src="https://img.shields.io/badge/Gmail-05070e?style=flat-square&logo=gmail&logoColor=fca5a5" alt="Gmail" /></a>
+  <a href="https://discord.com"><img src="https://img.shields.io/badge/Discord-05070e?style=flat-square&logo=discord&logoColor=a5b4fc" alt="Discord" /></a>
+</p>
 
 <!--
   Replace the placeholder links above with your real URLs when you're ready:
