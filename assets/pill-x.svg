@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 40" width="142" height="40" role="img" aria-label="Twitter">
+  <defs>
+    <linearGradient id="p_x_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111b32"/>
+      <stop offset="100%" stop-color="#050a14"/>
+    </linearGradient>
+    <linearGradient id="p_x_gl" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="p_x_cp">
+      <rect x="1.5" y="1.5" width="139" height="37" rx="20"/>
+    </clipPath>
+  </defs>
+  <rect x="1.5" y="1.5" width="139" height="37" rx="20" fill="url(#p_x_bg)"/>
+  <g clip-path="url(#p_x_cp)">
+    <rect x="4" y="2" width="134" height="15" rx="8" fill="url(#p_x_gl)"/>
+    <polygon points="-34,0 -14,0 -26,40 -46,40" fill="#e0f2fe" opacity="0.16">
+      <animateTransform attributeName="transform" type="translate" values="0,0;228,0;228,0" dur="4.6s" begin="2.4s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  <rect x="1.5" y="1.5" width="139" height="37" rx="20" fill="none" stroke="#e0f2fe" stroke-opacity="0.52" stroke-width="1"/>
+  <g transform="translate(31.8, 11)"><path d="M13.6 2h2.3l-5 5.7 5.9 7.8h-4.6l-3.6-4.7-4.1 4.7H2.2l5.3-6.1L1.9 2h4.7l3.3 4.3 3.7-4.3zm-.8 12.1h1.3L6 3.3H4.7l8.1 10.8z" fill="#f1f5f9"/></g>
+  <text x="57.8" y="24.5" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">Twitter</text>
+</svg>
