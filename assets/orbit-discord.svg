@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 148" width="180" height="148" role="img" aria-label="Discord">
+  <defs>
+    <!-- Seamless obsidian deep-space backdrop -->
+    <linearGradient id="og_dc_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#020308"/>
+      <stop offset="50%" stop-color="#04060e"/>
+      <stop offset="100%" stop-color="#020308"/>
+    </linearGradient>
+
+    <!-- Realistic astronomical sphere shading (lit upper-left crescent -> deep night shadow) -->
+    <radialGradient id="og_dc_sphere" cx="28%" cy="24%" r="76%">
+      <stop offset="0%" stop-color="#c7d2fe"/>
+      <stop offset="22%" stop-color="#312e81"/>
+      <stop offset="60%" stop-color="#0c0a24"/>
+      <stop offset="88%" stop-color="#04060c"/>
+      <stop offset="100%" stop-color="#010205"/>
+    </radialGradient>
+
+    <!-- Night-side terminator shadow mask -->
+    <radialGradient id="og_dc_term" cx="80%" cy="78%" r="66%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.88"/>
+      <stop offset="52%" stop-color="#000000" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle atmospheric scatter halo (no filter blur!) -->
+    <radialGradient id="og_dc_atmo" cx="50%" cy="50%" r="50%">
+      <stop offset="56%" stop-color="#a5b4fc" stop-opacity="0.24"/>
+      <stop offset="80%" stop-color="#312e81" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="og_dc_ring" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.05"/>
+      <stop offset="26%" stop-color="#93c5fd" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.46"/>
+      <stop offset="76%" stop-color="#93c5fd" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <linearGradient id="og_dc_track" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#e2e8f0" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="og_dc_sphereClip">
+      <circle cx="0" cy="0" r="29"/>
+    </clipPath>
+    <clipPath id="og_dc_backHalf">
+      <rect x="-56" y="-56" width="112" height="56"/>
+    </clipPath>
+    <clipPath id="og_dc_frontHalf">
+      <rect x="-56" y="0" width="112" height="56"/>
+    </clipPath>
+  </defs>
+
+  <!-- Continuous pitch-black strip background -->
+  <path d="M 0,1 L 166,1 Q 179,1 179,15 L 179,133 Q 179,147 165,147 L 0,147 L 1,1 Z" fill="url(#og_dc_bg)"/>
+
+  <!-- Subtle twinkling astronomical dust -->
+  <circle cx="22.8" cy="112.7" r="0.42" fill="#fef3c7" opacity="0.55"/><circle cx="130.5" cy="42.6" r="0.53" fill="#bae6fd" opacity="0.42"/><circle cx="71.6" cy="53.8" r="0.71" fill="#bae6fd" opacity="0.62"/><circle cx="134.8" cy="14.4" r="0.48" fill="#e2e8f0" opacity="0.41"/><circle cx="10.4" cy="60.2" r="0.46" fill="#bae6fd" opacity="0.28"/><circle cx="90.3" cy="90.7" r="0.45" fill="#e2e8f0" opacity="0.36"/><circle cx="58.1" cy="99.6" r="0.40" fill="#bae6fd" opacity="0.32"/><circle cx="67.4" cy="31.9" r="0.58" fill="#e2e8f0" opacity="0.28"/><circle cx="98.9" cy="57.5" r="0.50" fill="#e2e8f0" opacity="0.54"/><circle cx="125.8" cy="99.2" r="0.64" fill="#ffffff" opacity="0.36"/><circle cx="115.8" cy="18.5" r="0.38" fill="#fef3c7" opacity="0.31"/><circle cx="52.3" cy="19.1" r="0.56" fill="#bae6fd" opacity="0.40"/><circle cx="19.2" cy="38.3" r="0.53" fill="#fef3c7" opacity="0.28"/><circle cx="99.7" cy="61.0" r="0.44" fill="#fef3c7" opacity="0.21"/>
+
+  <!-- Continuous solar-system orbital guide line linking all 5 planets -->
+  <line x1="-4" y1="64" x2="162" y2="64" stroke="url(#og_dc_track)" stroke-width="0.9" stroke-dasharray="3 6"/>
+
+  <!-- Subtle local elliptical orbit path -->
+  <ellipse cx="90" cy="64" rx="20" ry="7.5" fill="none" stroke="#93c5fd" stroke-opacity="0.16" stroke-width="0.8"/>
+
+  <!-- Moving 3D planet riding smoothly along its own elliptical orbit! -->
+  <g transform="translate(90,64)">
+    <g>
+      <animateMotion dur="9.0s" begin="-5.8s" repeatCount="indefinite" path="M -20,0 A 20,7.5 0 1,1 20,0 A 20,7.5 0 1,1 -20,0 Z"/>
+
+      <!-- Soft atmospheric aura -->
+      <circle r="41" fill="url(#og_dc_atmo)"/>
+
+      <!-- Back half of tilted ring -->
+      <g clip-path="url(#og_dc_backHalf)">
+        <g transform="rotate(-13)">
+          <ellipse rx="44" ry="10.5" fill="none" stroke="url(#og_dc_ring)" stroke-width="3.6"/>
+          <ellipse rx="38" ry="8.7" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.7"/>
+        </g>
+      </g>
+
+      <!-- Textured matte-satin realistic planet sphere -->
+      <circle r="29" fill="url(#og_dc_sphere)"/>
+      <g clip-path="url(#og_dc_sphereClip)">
+        <ellipse cx="0" cy="-11" rx="34" ry="4.5" fill="#818cf8" opacity="0.18" transform="rotate(-10 0 -11)"/>
+        <ellipse cx="0" cy="3" rx="36" ry="5.5" fill="#c7d2fe" opacity="0.09" transform="rotate(-10 0 3)"/>
+        <ellipse cx="0" cy="14" rx="34" ry="4.0" fill="#818cf8" opacity="0.14" transform="rotate(-10 0 14)"/>
+        <circle r="29" fill="url(#og_dc_term)"/>
+      </g>
+
+      <!-- Razor-thin lit Fresnel crescent rim (no glossy candy sticker!) -->
+      <path d="M -25,-14 A 29,29 0 0 1 16,-24" fill="none" stroke="#a5b4fc" stroke-opacity="0.58" stroke-width="1.1" stroke-linecap="round"/>
+
+      <!-- Crisp refined emblem on the planet face -->
+      <g transform="translate(-11,-11) scale(0.92)">
+        <g transform="translate(0.8,1.2)" opacity="0.50"><path d="M19.3 6.2a15.3 15.3 0 0 0-3.8-1.2l-.2.4a11.3 11.3 0 0 0-6.6 0l-.2-.4a15.3 15.3 0 0 0-3.8 1.2C2.4 9.7 1.8 13.1 2.1 16.5a15.4 15.4 0 0 0 4.6 2.3l1-1.6a9.8 9.8 0 0 1-1.5-.7l.4-.3a10.9 10.9 0 0 0 10.8 0l.4.3c-.5.3-1 .5-1.5.7l1 1.6a15.4 15.4 0 0 0 4.6-2.3c.4-3.9-.6-7.3-2.6-10.3zM8.9 14.3c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8-.7 1.8-1.6 1.8zm6.2 0c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8-.7 1.8-1.6 1.8z" fill="#02040a"/></g>
+        <path d="M19.3 6.2a15.3 15.3 0 0 0-3.8-1.2l-.2.4a11.3 11.3 0 0 0-6.6 0l-.2-.4a15.3 15.3 0 0 0-3.8 1.2C2.4 9.7 1.8 13.1 2.1 16.5a15.4 15.4 0 0 0 4.6 2.3l1-1.6a9.8 9.8 0 0 1-1.5-.7l.4-.3a10.9 10.9 0 0 0 10.8 0l.4.3c-.5.3-1 .5-1.5.7l1 1.6a15.4 15.4 0 0 0 4.6-2.3c.4-3.9-.6-7.3-2.6-10.3zM8.9 14.3c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8-.7 1.8-1.6 1.8zm6.2 0c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8-.7 1.8-1.6 1.8z" fill="#f8fafc"/>
+      </g>
+
+      <!-- Front half of tilted ring -->
+      <g clip-path="url(#og_dc_frontHalf)">
+        <g transform="rotate(-13)">
+          <ellipse rx="44" ry="10.5" fill="none" stroke="url(#og_dc_ring)" stroke-width="3.6"/>
+          <ellipse rx="38" ry="8.7" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+        </g>
+      </g>
+
+      <!-- Tiny crisp orbiting satellite moon -->
+      <g transform="rotate(-13)">
+        <circle r="2.2" fill="#fef3c7">
+          <animateMotion dur="5.6s" begin="-5.8s" repeatCount="indefinite" path="M -44,0 A 44,10.5 0 1,1 44,0 A 44,10.5 0 1,1 -44,0 Z"/>
+        </circle>
+      </g>
+    </g>
+  </g>
+
+  <!-- Minimal cinema-grade wide-tracked label (no sloppy pill box!) -->
+  <text x="90" y="124" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="500" letter-spacing="2.6" fill="#cbd5e1">DISCORD</text>
+  <line x1="78" y1="133" x2="102" y2="133" stroke="#a5b4fc" stroke-opacity="0.45" stroke-width="0.9" stroke-linecap="round"/>
+
+  <!-- Whisper-thin continuous obsidian frame edges -->
+  <line x1="0" y1="1" x2="166" y2="1" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="0" y1="147" x2="166" y2="147" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+</svg>
